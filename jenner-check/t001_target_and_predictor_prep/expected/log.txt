@@ -1,0 +1,243 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* mock listings standing in for Chicago_Listings.xlsx (same column names) */
+4          data WORK.Import;
+5            infile datalines dsd dlm='|' truncover;
+6            length neighbourhood_cleansed $20 property_type $30 room_type $20 instant_bookable $1;
+7            input id neighbourhood_cleansed property_type room_type accommodates bathrooms bedrooms beds price
+8                  host_response_rate host_acceptance_rate minimum_nights maximum_nights number_of_reviews
+9                  availability_30 instant_bookable reviews_per_month review_scores_rating review_scores_accuracy
+10                 review_scores_cleanliness review_scores_checkin review_scores_communication
+11                 review_scores_location review_scores_value;
+12           datalines;
+103        ;
+104        run;
+NOTE: DATA WORK.IMPORT
+
+NOTE: Processing inline DATALINES (90 lines)
+
+NOTE: The data set WORK.IMPORT has 90 observations and 24 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+105
+106        /* STEP 2: Investigating the dependent variable */
+107
+108        *Checking for missing or nonsensical values;
+109        PROC UNIVARIATE DATA=WORK.Import;
+110        	VAR Price;
+111        	HISTOGRAM / Normal;
+112        RUN;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_histogram_price.svg
+113
+114        *No missing values but outliers are observed.
+115        List of Outliers;
+116        PROC SQL;
+117        	SELECT id, neighbourhood_cleansed 'Area', room_type 'Description', accommodates 'Capacity',
+118        	bathrooms, bedrooms, beds, price
+119        	FROM WORK.Import
+120            WHERE price < 27 OR price > 1248
+121            ORDER BY price;
+122        RUN;
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+123
+124
+125        *Target variable Data Transformation & Outliers Elimination;
+126        DATA WORK.Airbnb;
+127            SET WORK.Import;
+128            WHERE 27 < price < 1248;
+129            Price_Log = LOG(Price);
+130        RUN;
+NOTE: DATA WORK.AIRBNB
+
+
+NOTE: There were 87 observations read from the data set WORK.IMPORT.
+      WHERE (27<price) and (price<1248);
+NOTE: The data set WORK.AIRBNB has 87 observations and 25 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+131
+132        *New dataset Airbnb contains 8346 rows;
+133
+134        *Checking the Transformed Target Variable;
+135        PROC UNIVARIATE DATA=WORK.Airbnb;
+136        	VAR Price_Log;
+137        	HISTOGRAM / NORMAL;
+138        RUN;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_histogram_price_log.svg
+139
+140        /* STEP 3: Investigating the numeric predictors */
+141
+142        *Checking for Missing values, other summary stats;
+143        PROC MEANS DATA=Work.Airbnb
+144        	(KEEP=host_response_rate host_acceptance_rate accommodates
+145        	bathrooms bedrooms beds availability_30 number_of_reviews review_scores_rating
+146        	review_scores_accuracy review_scores_cleanliness review_scores_checkin
+147        	review_scores_communication review_scores_location review_scores_value reviews_per_month)
+148        	N NMISS MIN MAX MEAN MEDIAN STD;
+149        RUN;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+150
+151
+152        *Replacing the missing values in predictors;
+153        DATA Work.Airbnb;
+154          SET Work.Airbnb;
+155
+156          /* Replace missing values in host_response_rate with the mean */
+157          host_response_rate = COALESCE(host_response_rate, 0.97);
+158
+159          /* Replace missing values in host_acceptance_rate with the mean */
+160          host_acceptance_rate = COALESCE(host_acceptance_rate, 0.92);
+161
+162          /* Replace missing values in bathrooms with "Zero" */
+163          bathrooms = COALESCE(bathrooms, 0);
+164
+165          /* Replace missing values in bedrooms with the minimum*/
+166          bedrooms = COALESCE(bedrooms, 1);
+167
+168          /* Replace missing values in beds with the minimum*/
+169          beds = COALESCE(beds, 1);
+170
+171          /* Replace missing values in review_scores_rating with the mean */
+172          review_scores_rating = COALESCE(review_scores_rating, 4.74);
+173
+174          /* Replace missing values in review_scores_accuracy with the mean */
+175          review_scores_accuracy = COALESCE(review_scores_accuracy, 4.79);
+176
+177          /* Replace missing values in review_scores_cleanliness with the mean */
+178          review_scores_cleanliness = COALESCE(review_scores_cleanliness, 4.74);
+179
+180          /* Replace missing values in review_scores_checkin with the mean */
+181          review_scores_checkin = COALESCE(review_scores_checkin, 4.84);
+182
+183          /* Replace missing values in review_scores_communication with the mean */
+184          review_scores_communication = COALESCE(review_scores_communication, 4.85);
+185
+186          /* Replace missing values in review_scores_location with the mean */
+187          review_scores_location = COALESCE(review_scores_location, 4.76);
+188
+189          /* Replace missing values in review_scores_value with the mean */
+190          review_scores_value = COALESCE(review_scores_value, 4.67);
+191
+192          /* Replace missing values in reviews_per_month with the mean */
+193          reviews_per_month = COALESCE(reviews_per_month, 1.95);
+194
+195        RUN;
+NOTE: DATA WORK.AIRBNB
+
+
+NOTE: There were 87 observations read from the data set WORK.AIRBNB.
+NOTE: The data set WORK.AIRBNB has 87 observations and 25 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+196
+197
+198        *Extracting Percentiles from predictors for setting thresholds;
+199        PROC MEANS DATA= Work.Airbnb (KEEP = accommodates bathrooms bedrooms beds )
+200        	p1 p10 p25 p50 p75 p90 p95 p99;
+201        RUN;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+202
+203        * Setting thresholds for specified variables;
+204        DATA WORK.Airbnb;
+205            SET WORK.Airbnb;
+206            if accommodates > 16 then accommodates = 16;
+207            if bathrooms > 4 then bathrooms = 4;
+208            if bedrooms > 5 then bedrooms = 5;
+209            if beds > 9 then beds = 9;
+210        RUN;
+NOTE: DATA WORK.AIRBNB
+
+
+NOTE: There were 87 observations read from the data set WORK.AIRBNB.
+NOTE: The data set WORK.AIRBNB has 87 observations and 25 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+211
+212        *Checking levels in numeric variables;
+213        PROC FREQ DATA=WORK.Airbnb nlevels;
+214          TABLES accommodates availability_30 bathrooms bedrooms beds;
+215        RUN;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+216
+217        *Collapsing numeric variables into Categories;
+218        DATA WORK.Airbnb;
+219            SET WORK.Airbnb;
+220
+221        	/* Categorize accommodates */
+222            IF accommodates <= 2 THEN
+223                accom_cat = 'Very_Small';
+224            ELSE IF accommodates <= 4 THEN
+225                accom_cat = 'Small';
+226            ELSE IF accommodates <= 6 THEN
+227                accom_cat = 'Medium';
+228            ELSE
+229                accom_cat = 'Large';
+230
+231            /* Categorize availability_30 */
+232            IF availability_30 = 0 THEN avail_cat = "Booked";
+233          	ELSE IF availability_30 <= 10 THEN avail_cat = "Low";
+234          	ELSE IF availability_30 <= 20 THEN avail_cat = "Medium";
+235          	ELSE avail_cat = "High";
+236
+237
+238        	/* Categorize bathrooms */
+239        	IF bathrooms = 0 THEN bath_cat = "Nil";
+240          	ELSE IF bathrooms IN (0.5, 1, 1.5) THEN bath_cat = "Normal";
+241          	ELSE IF bathrooms IN (2, 2.5) THEN bath_cat = "Extra";
+242          	ELSE IF bathrooms IN (3, 3.5, 4) THEN bath_cat = "Luxury";
+243
+244        	/* Categorize bedrooms */
+245        	IF bedrooms = 1 THEN bedrooms_cat = "Single";
+246          	ELSE IF bedrooms = 2 THEN bedrooms_cat = "Double";
+247          	ELSE IF bedrooms > 2 THEN bedrooms_cat = "Extra";
+248
+249        	/* Categorize beds*/
+250            IF beds = 1 THEN beds_Cat = "Single";
+251          	ELSE IF beds = 2 THEN beds_Cat = "Double";
+252          	ELSE IF beds > 2 THEN beds_Cat = "Extra";
+253
+254        RUN;
+NOTE: DATA WORK.AIRBNB
+
+
+NOTE: There were 87 observations read from the data set WORK.AIRBNB.
+NOTE: The data set WORK.AIRBNB has 87 observations and 30 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+255
+256        *Feature Engineering;
+257        DATA WORK.Airbnb;
+258            SET WORK.Airbnb;
+259
+260            /* Calculate beds_per_person */
+261            IF beds NOT IN (., 0) THEN
+262                beds_per_person = beds / accommodates;
+263            ELSE
+264                beds_per_person = 0;
+265
+266            /* Calculate bath_per_person */
+267            IF bathrooms NOT IN (., 0) THEN
+268                bath_per_person = bathrooms / accommodates;
+269            ELSE
+270                bath_per_person = 0;
+NOTE: DATA WORK.AIRBNB
+
+
+NOTE: There were 87 observations read from the data set WORK.AIRBNB.
+NOTE: The data set WORK.AIRBNB has 87 observations and 32 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

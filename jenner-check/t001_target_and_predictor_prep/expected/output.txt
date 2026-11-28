@@ -1,0 +1,306 @@
+                                                   The Jenner System             09:05 Saturday, November 28, 2026     1
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  price
+
+                                                        Moments
+
+                            N                          90    Sum Weights                 90
+                            Mean               239.233333    Sum Observations         21531
+                            Std Deviation      217.558467    Variance            47331.6865
+                            Skewness             6.006069    Kurtosis            48.6109051
+                            Uncorrected SS        9363453    Corrected SS         4212520.1
+                            Coeff Variation    90.9398635    Std Error Mean       22.932676
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     239.2333     Std Deviation          217.55847
+                                 Median   229.0000     Variance                   47332
+                                 Mode      10.0000     Range                       1990
+                                                       Interquartile Range    195.00000
+
+     Note: The mode displayed is the smallest of 9 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  10.43199    Pr > |t|    <.0001
+                                    Sign           M        45    Pr >= |M|   <.0001
+                                    Signed Rank    S    2047.5    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max      2000.0
+                                                99%           2000.0
+                                                95%            392.0
+                                                90%            375.5
+                                                75% Q3         322.0
+                                                50% Median     229.0
+                                                25% Q1         127.0
+                                                10%             67.0
+                                                5%              44.0
+                                                1%              10.0
+                                                0% Min          10.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               10        90       392        24
+                                               10        30       395         6
+                                               40        71       398        49
+                                               41        44       399         4
+                                               44        59      2000        60
+
+
+
+
+      Fitted Normal Distribution for price
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        239.2333
+Std Dev     Sigma     217.5585
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.22025296   Pr > D        <0.010
+Cramer-von Mises    W-Sq    0.95656965   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    6.67022402   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0     10.00000   -266.88334
+     5.0     44.00000   -118.61850
+    10.0     67.00000    -39.57906
+    25.0    127.00000     92.49238
+    50.0    229.00000    239.23333
+    75.0    322.00000    385.97429
+    90.0    375.50000    518.04573
+    95.0    392.00000    597.08517
+    99.0   2000.00000    745.35001
+
+                                                   The Jenner System             09:05 Saturday, November 28, 2026     2
+
+      id  Area                  Description           Capacity  bathrooms  bedrooms      beds     price
+-------------------------------------------------------------------------------------------------------
+      30  Near North Side       Entire home/apt              3          2         1         1        10
+      90  Near North Side       Entire home/apt              5          1         6         2        10
+      60  Near North Side       Entire home/apt              2          5         2         1      2000
+                                                   The Jenner System             09:05 Saturday, November 28, 2026     3
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Price_Log
+
+                                                        Moments
+
+                            N                          87    Sum Weights                 87
+                            Mean               5.25968271    Sum Observations    457.592396
+                            Std Deviation       0.6102165    Variance            0.37236417
+                            Skewness           -0.8615347    Kurtosis            -0.1666041
+                            Uncorrected SS     2438.81413    Corrected SS        32.0233189
+                            Coeff Variation    11.6017739    Std Error Mean      0.06542208
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     5.259683     Std Deviation            0.61022
+                                 Median   5.438079     Variance                 0.37236
+                                 Mode     4.204693     Range                    2.30008
+                                                       Interquartile Range      0.93036
+
+     Note: The mode displayed is the smallest of 8 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  80.39615    Pr > |t|    <.0001
+                                    Sign           M      43.5    Pr >= |M|   <.0001
+                                    Signed Rank    S      1914    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max     5.98896
+                                                99%          5.98896
+                                                95%          5.96615
+                                                90%          5.92158
+                                                75% Q3       5.77455
+                                                50% Median   5.43808
+                                                25% Q1       4.84419
+                                                10%          4.23411
+                                                5%           4.12713
+                                                1%           3.68888
+                                                0% Min       3.68888
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                          3.68888        69   5.96615        68
+                                          3.71357        43   5.97126        24
+                                          3.78419        58   5.97889         6
+                                          3.98898         1   5.98645        48
+                                          4.12713        35   5.98896         4
+
+
+
+
+      Fitted Normal Distribution for Price_Log
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        5.259683
+Std Dev     Sigma     0.610216
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.14178555   Pr > D        <0.010
+Cramer-von Mises    W-Sq    0.43833199   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    2.65765777   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      3.68888      3.84011
+     5.0      4.12713      4.25597
+    10.0      4.23411      4.47766
+    25.0      4.84419      4.84810
+    50.0      5.43808      5.25968
+    75.0      5.77455      5.67127
+    90.0      5.92158      6.04171
+    95.0      5.96615      6.26340
+    99.0      5.98896      6.67926
+
+                                                   The Jenner System             09:05 Saturday, November 28, 2026     4
+
+                                                  The MEANS Procedure
+
+  Variable                       N   N Miss        Minimum        Maximum           Mean         Median        Std Dev
+  --------------------------------------------------------------------------------------------------------------------
+  accommodates                  87        0      1.0000000     18.0000000      5.4942529      4.0000000      4.3021724
+  bathrooms                     87        0      0.5000000      5.0000000      2.0977011      2.0000000      1.3443229
+  bedrooms                      87        0      1.0000000      6.0000000      2.4022989      2.0000000      1.8137701
+  beds                          87        0      1.0000000     10.0000000      3.4482759      2.0000000      3.3332665
+  host_response_rate            78        9      0.6000000      0.9900000      0.8041026      0.7950000      0.1160434
+  host_acceptance_rate          80        7      0.5100000      1.0000000      0.7293750      0.7400000      0.1452309
+  number_of_reviews             87        0      0.0000000    197.0000000    101.4942529    101.0000000     58.8164021
+  availability_30               87        0      0.0000000     30.0000000     13.0574713     12.0000000     10.9749782
+  reviews_per_month             83        4      0.1900000      4.9600000      2.6148193      2.7500000      1.4612552
+  review_scores_rating          79        8      3.5200000      5.0000000      4.2216456      4.1900000      0.4235002
+  review_scores_accuracy        77       10      3.5200000      4.9800000      4.2451948      4.2400000      0.4167374
+  review_scores_cleanliness     79        8      3.5400000      4.9800000      4.2207595      4.2000000      0.4321941
+  review_scores_checkin         77       10      3.5000000      4.9500000      4.2372727      4.1900000      0.4293711
+  review_scores_communication   75       12      3.5300000      5.0000000      4.2308000      4.1700000      0.4496538
+  review_scores_location        81        6      3.5000000      4.9900000      4.2718519      4.3000000      0.4349486
+  review_scores_value           85        2      3.5100000      5.0000000      4.1794118      4.1200000      0.4746561
+  --------------------------------------------------------------------------------------------------------------------
+
+                                                   The Jenner System             09:05 Saturday, November 28, 2026     5
+
+                                                  The MEANS Procedure
+
+     Variable          1st Pctl     10th Pctl     25th Pctl     50th Pctl     75th Pctl     90th Pctl     95th Pctl
+     --------------------------------------------------------------------------------------------------------------
+     accommodates     1.0000000     2.0000000     3.0000000     4.0000000     8.0000000    10.0000000    18.0000000
+     bathrooms        0.5000000     0.5000000     1.0000000     2.0000000     2.5000000     5.0000000     5.0000000
+     bedrooms         1.0000000     1.0000000     1.0000000     2.0000000     3.0000000     6.0000000     6.0000000
+     beds             1.0000000     1.0000000     1.0000000     2.0000000     3.0000000    10.0000000    10.0000000
+     --------------------------------------------------------------------------------------------------------------
+
+                                               Variable         99th Pctl
+                                               --------------------------
+                                               accommodates    18.0000000
+                                               bathrooms        5.0000000
+                                               bedrooms         6.0000000
+                                               beds            10.0000000
+                                               --------------------------
+
+                                                   The Jenner System             09:05 Saturday, November 28, 2026     6
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+accommodates                  9
+availability_30               5
+bathrooms                     7
+bedrooms                      4
+beds                          4
+
+
+                                                                   Cumulative    Cumulative
+                         accommodates    Frequency    Percent     Frequency      Percent
+                         ---------------------------------------------------------------------
+                         1                       8      9.20            8         9.20
+                         2                      13     14.94           21        24.14
+                         3                      10     11.49           31        35.63
+                         4                      18     20.69           49        56.32
+                         5                       8      9.20           57        65.52
+                         6                       8      9.20           65        74.71
+                         8                       7      8.05           72        82.76
+                         10                      9     10.34           81        93.10
+                         16                      6      6.90           87       100.00
+
+                                                                     Cumulative    Cumulative
+                        availability_30    Frequency    Percent     Frequency      Percent
+                        ------------------------------------------------------------------------
+                        0                         19     21.84           19        21.84
+                        5                         19     21.84           38        43.68
+                        12                        18     20.69           56        64.37
+                        25                        21     24.14           77        88.51
+                        30                        10     11.49           87       100.00
+
+                                                                  Cumulative    Cumulative
+                           bathrooms    Frequency    Percent     Frequency      Percent
+                           ------------------------------------------------------------------
+                           0.5                 11     12.64           11        12.64
+                           1                   19     21.84           30        34.48
+                           1.5                  8      9.20           38        43.68
+                           2                   16     18.39           54        62.07
+                           2.5                 14     16.09           68        78.16
+                           3                    8      9.20           76        87.36
+                           4                   11     12.64           87       100.00
+
+                                                                 Cumulative    Cumulative
+                           bedrooms    Frequency    Percent     Frequency      Percent
+                           -----------------------------------------------------------------
+                           1                  41     47.13           41        47.13
+                           2                  15     17.24           56        64.37
+                           3                  16     18.39           72        82.76
+                           5                  15     17.24           87       100.00
+
+                                                               Cumulative    Cumulative
+                             beds    Frequency    Percent     Frequency      Percent
+                             -------------------------------------------------------------
+                             1              30     34.48           30        34.48
+                             2              20     22.99           50        57.47
+                             3              20     22.99           70        80.46
+                             9              17     19.54           87       100.00

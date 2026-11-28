@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_transform_and_split",
+  "source_file": "Airbnb_Data_Analysis_Bhaskar.sas",
+  "source_blob_sha": "7f767f3a22303b32cf2fc917c91563fcc4863cfc",
+  "source_commit": "8a298e1a840be927170f726967bb0285aa34ea9d",
+  "notes": "STEP 2-4 prep plus predictor transformations, categorised character variables and the SURVEYSELECT 80/20 TRAIN/TEST split, on mock listings standing in for Chicago_Listings.xlsx."
+}
