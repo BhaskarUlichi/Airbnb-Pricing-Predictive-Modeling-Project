@@ -1,0 +1,1584 @@
+                                                   The Jenner System             09:05 Saturday, November 28, 2026     1
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  price
+
+                                                        Moments
+
+                            N                          90    Sum Weights                 90
+                            Mean               239.233333    Sum Observations         21531
+                            Std Deviation      217.558467    Variance            47331.6865
+                            Skewness             6.006069    Kurtosis            48.6109051
+                            Uncorrected SS        9363453    Corrected SS         4212520.1
+                            Coeff Variation    90.9398635    Std Error Mean       22.932676
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     239.2333     Std Deviation          217.55847
+                                 Median   229.0000     Variance                   47332
+                                 Mode      10.0000     Range                       1990
+                                                       Interquartile Range    195.00000
+
+     Note: The mode displayed is the smallest of 9 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  10.43199    Pr > |t|    <.0001
+                                    Sign           M        45    Pr >= |M|   <.0001
+                                    Signed Rank    S    2047.5    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max      2000.0
+                                                99%           2000.0
+                                                95%            392.0
+                                                90%            375.5
+                                                75% Q3         322.0
+                                                50% Median     229.0
+                                                25% Q1         127.0
+                                                10%             67.0
+                                                5%              44.0
+                                                1%              10.0
+                                                0% Min          10.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               10        90       392        24
+                                               10        30       395         6
+                                               40        71       398        49
+                                               41        44       399         4
+                                               44        59      2000        60
+
+
+
+
+      Fitted Normal Distribution for price
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        239.2333
+Std Dev     Sigma     217.5585
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.22025296   Pr > D        <0.010
+Cramer-von Mises    W-Sq    0.95656965   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    6.67022402   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0     10.00000   -266.88334
+     5.0     44.00000   -118.61850
+    10.0     67.00000    -39.57906
+    25.0    127.00000     92.49238
+    50.0    229.00000    239.23333
+    75.0    322.00000    385.97429
+    90.0    375.50000    518.04573
+    95.0    392.00000    597.08517
+    99.0   2000.00000    745.35001
+
+                                                   The Jenner System             09:05 Saturday, November 28, 2026     2
+
+      id  Area                  Description           Capacity  bathrooms  bedrooms      beds     price
+-------------------------------------------------------------------------------------------------------
+      30  Near North Side       Entire home/apt              3          2         1         1        10
+      90  Near North Side       Entire home/apt              5          1         6         2        10
+      60  Near North Side       Entire home/apt              2          5         2         1      2000
+                                                   The Jenner System             09:05 Saturday, November 28, 2026     3
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  Price_Log
+
+                                                        Moments
+
+                            N                          87    Sum Weights                 87
+                            Mean               5.25968271    Sum Observations    457.592396
+                            Std Deviation       0.6102165    Variance            0.37236417
+                            Skewness           -0.8615347    Kurtosis            -0.1666041
+                            Uncorrected SS     2438.81413    Corrected SS        32.0233189
+                            Coeff Variation    11.6017739    Std Error Mean      0.06542208
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     5.259683     Std Deviation            0.61022
+                                 Median   5.438079     Variance                 0.37236
+                                 Mode     4.204693     Range                    2.30008
+                                                       Interquartile Range      0.93036
+
+     Note: The mode displayed is the smallest of 8 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  80.39615    Pr > |t|    <.0001
+                                    Sign           M      43.5    Pr >= |M|   <.0001
+                                    Signed Rank    S      1914    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max     5.98896
+                                                99%          5.98896
+                                                95%          5.96615
+                                                90%          5.92158
+                                                75% Q3       5.77455
+                                                50% Median   5.43808
+                                                25% Q1       4.84419
+                                                10%          4.23411
+                                                5%           4.12713
+                                                1%           3.68888
+                                                0% Min       3.68888
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                          3.68888        69   5.96615        68
+                                          3.71357        43   5.97126        24
+                                          3.78419        58   5.97889         6
+                                          3.98898         1   5.98645        48
+                                          4.12713        35   5.98896         4
+
+
+
+
+      Fitted Normal Distribution for Price_Log
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        5.259683
+Std Dev     Sigma     0.610216
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.14178555   Pr > D        <0.010
+Cramer-von Mises    W-Sq    0.43833199   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    2.65765777   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      3.68888      3.84011
+     5.0      4.12713      4.25597
+    10.0      4.23411      4.47766
+    25.0      4.84419      4.84810
+    50.0      5.43808      5.25968
+    75.0      5.77455      5.67127
+    90.0      5.92158      6.04171
+    95.0      5.96615      6.26340
+    99.0      5.98896      6.67926
+
+                                                   The Jenner System             09:05 Saturday, November 28, 2026     4
+
+                                                  The MEANS Procedure
+
+  Variable                       N   N Miss        Minimum        Maximum           Mean         Median        Std Dev
+  --------------------------------------------------------------------------------------------------------------------
+  accommodates                  87        0      1.0000000     18.0000000      5.4942529      4.0000000      4.3021724
+  bathrooms                     87        0      0.5000000      5.0000000      2.0977011      2.0000000      1.3443229
+  bedrooms                      87        0      1.0000000      6.0000000      2.4022989      2.0000000      1.8137701
+  beds                          87        0      1.0000000     10.0000000      3.4482759      2.0000000      3.3332665
+  host_response_rate            78        9      0.6000000      0.9900000      0.8041026      0.7950000      0.1160434
+  host_acceptance_rate          80        7      0.5100000      1.0000000      0.7293750      0.7400000      0.1452309
+  number_of_reviews             87        0      0.0000000    197.0000000    101.4942529    101.0000000     58.8164021
+  availability_30               87        0      0.0000000     30.0000000     13.0574713     12.0000000     10.9749782
+  reviews_per_month             83        4      0.1900000      4.9600000      2.6148193      2.7500000      1.4612552
+  review_scores_rating          79        8      3.5200000      5.0000000      4.2216456      4.1900000      0.4235002
+  review_scores_accuracy        77       10      3.5200000      4.9800000      4.2451948      4.2400000      0.4167374
+  review_scores_cleanliness     79        8      3.5400000      4.9800000      4.2207595      4.2000000      0.4321941
+  review_scores_checkin         77       10      3.5000000      4.9500000      4.2372727      4.1900000      0.4293711
+  review_scores_communication   75       12      3.5300000      5.0000000      4.2308000      4.1700000      0.4496538
+  review_scores_location        81        6      3.5000000      4.9900000      4.2718519      4.3000000      0.4349486
+  review_scores_value           85        2      3.5100000      5.0000000      4.1794118      4.1200000      0.4746561
+  --------------------------------------------------------------------------------------------------------------------
+
+                                                   The Jenner System             09:05 Saturday, November 28, 2026     5
+
+                                                  The MEANS Procedure
+
+     Variable          1st Pctl     10th Pctl     25th Pctl     50th Pctl     75th Pctl     90th Pctl     95th Pctl
+     --------------------------------------------------------------------------------------------------------------
+     accommodates     1.0000000     2.0000000     3.0000000     4.0000000     8.0000000    10.0000000    18.0000000
+     bathrooms        0.5000000     0.5000000     1.0000000     2.0000000     2.5000000     5.0000000     5.0000000
+     bedrooms         1.0000000     1.0000000     1.0000000     2.0000000     3.0000000     6.0000000     6.0000000
+     beds             1.0000000     1.0000000     1.0000000     2.0000000     3.0000000    10.0000000    10.0000000
+     --------------------------------------------------------------------------------------------------------------
+
+                                               Variable         99th Pctl
+                                               --------------------------
+                                               accommodates    18.0000000
+                                               bathrooms        5.0000000
+                                               bedrooms         6.0000000
+                                               beds            10.0000000
+                                               --------------------------
+
+                                                   The Jenner System             09:05 Saturday, November 28, 2026     6
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+accommodates                  9
+availability_30               5
+bathrooms                     7
+bedrooms                      4
+beds                          4
+
+
+                                                                   Cumulative    Cumulative
+                         accommodates    Frequency    Percent     Frequency      Percent
+                         ---------------------------------------------------------------------
+                         1                       8      9.20            8         9.20
+                         2                      13     14.94           21        24.14
+                         3                      10     11.49           31        35.63
+                         4                      18     20.69           49        56.32
+                         5                       8      9.20           57        65.52
+                         6                       8      9.20           65        74.71
+                         8                       7      8.05           72        82.76
+                         10                      9     10.34           81        93.10
+                         16                      6      6.90           87       100.00
+
+                                                                     Cumulative    Cumulative
+                        availability_30    Frequency    Percent     Frequency      Percent
+                        ------------------------------------------------------------------------
+                        0                         19     21.84           19        21.84
+                        5                         19     21.84           38        43.68
+                        12                        18     20.69           56        64.37
+                        25                        21     24.14           77        88.51
+                        30                        10     11.49           87       100.00
+
+                                                                  Cumulative    Cumulative
+                           bathrooms    Frequency    Percent     Frequency      Percent
+                           ------------------------------------------------------------------
+                           0.5                 11     12.64           11        12.64
+                           1                   19     21.84           30        34.48
+                           1.5                  8      9.20           38        43.68
+                           2                   16     18.39           54        62.07
+                           2.5                 14     16.09           68        78.16
+                           3                    8      9.20           76        87.36
+                           4                   11     12.64           87       100.00
+
+                                                                 Cumulative    Cumulative
+                           bedrooms    Frequency    Percent     Frequency      Percent
+                           -----------------------------------------------------------------
+                           1                  41     47.13           41        47.13
+                           2                  15     17.24           56        64.37
+                           3                  16     18.39           72        82.76
+                           5                  15     17.24           87       100.00
+
+                                                               Cumulative    Cumulative
+                             beds    Frequency    Percent     Frequency      Percent
+                             -------------------------------------------------------------
+                             1              30     34.48           30        34.48
+                             2              20     22.99           50        57.47
+                             3              20     22.99           70        80.46
+                             9              17     19.54           87       100.00
+                                                   The Jenner System             09:05 Saturday, November 28, 2026     7
+
+                                                The UNIVARIATE Procedure
+                                             Variable:  host_response_rate
+
+                                                        Moments
+
+                            N                          87    Sum Weights                 87
+                            Mean               0.82126437    Sum Observations         71.45
+                            Std Deviation      0.12099207    Variance            0.01463908
+                            Skewness           -0.1519161    Kurtosis             -1.325944
+                            Uncorrected SS        59.9383    Corrected SS        1.25896092
+                            Coeff Variation    14.7324141    Std Error Mean      0.01297171
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.821264     Std Deviation            0.12099
+                                 Median   0.830000     Variance                 0.01464
+                                 Mode     0.970000     Range                    0.39000
+                                                       Interquartile Range      0.23000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  63.31195    Pr > |t|    <.0001
+                                    Sign           M      43.5    Pr >= |M|   <.0001
+                                    Signed Rank    S      1914    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max        0.99
+                                                99%             0.99
+                                                95%             0.98
+                                                90%             0.97
+                                                75% Q3          0.94
+                                                50% Median      0.83
+                                                25% Q1          0.71
+                                                10%             0.65
+                                                5%              0.63
+                                                1%              0.60
+                                                0% Min          0.60
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                             0.60         2      0.98        31
+                                             0.61        85      0.98        44
+                                             0.61        52      0.98        57
+                                             0.62        18      0.99        68
+                                             0.63        28      0.99        69
+
+
+
+
+      Fitted Normal Distribution for host_response_rate
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        0.821264
+Std Dev     Sigma     0.120992
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.11444447   Pr > D        <0.010
+Cramer-von Mises    W-Sq    0.27222162   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    1.95792382   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      0.60000      0.53979
+     5.0      0.63000      0.62225
+    10.0      0.65000      0.66621
+    25.0      0.71000      0.73966
+    50.0      0.83000      0.82126
+    75.0      0.94000      0.90287
+    90.0      0.97000      0.97632
+    95.0      0.98000      1.02028
+    99.0      0.99000      1.10273
+
+
+                                                The UNIVARIATE Procedure
+                                            Variable:  host_acceptance_rate
+
+                                                        Moments
+
+                            N                          87    Sum Weights                 87
+                            Mean               0.74471264    Sum Observations         64.79
+                            Std Deviation      0.14864378    Variance            0.02209497
+                            Skewness           -0.1370025    Kurtosis            -1.3898185
+                            Uncorrected SS        50.1501    Corrected SS        1.90016782
+                            Coeff Variation    19.9598846    Std Error Mean      0.01593629
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.744713     Std Deviation            0.14864
+                                 Median   0.760000     Variance                 0.02209
+                                 Mode     0.920000     Range                    0.49000
+                                                       Interquartile Range      0.28000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  46.73063    Pr > |t|    <.0001
+                                    Sign           M      43.5    Pr >= |M|   <.0001
+                                    Signed Rank    S      1914    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max        1.00
+                                                99%             1.00
+                                                95%             0.95
+                                                90%             0.92
+                                                75% Q3          0.87
+                                                50% Median      0.76
+                                                25% Q1          0.59
+                                                10%             0.54
+                                                5%              0.53
+                                                1%              0.51
+                                                0% Min          0.51
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                             0.51        12      0.95        76
+                                             0.52        68      0.95        78
+                                             0.52        50      0.97        36
+                                             0.52        15      0.97        39
+                                             0.53        85      1.00        64
+
+
+
+
+      Fitted Normal Distribution for host_acceptance_rate
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        0.744713
+Std Dev     Sigma     0.148644
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.11856363   Pr > D        <0.010
+Cramer-von Mises    W-Sq      0.321237   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    2.16303981   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      0.51000      0.39892
+     5.0      0.53000      0.50022
+    10.0      0.54000      0.55422
+    25.0      0.59000      0.64445
+    50.0      0.76000      0.74471
+    75.0      0.87000      0.84497
+    90.0      0.92000      0.93521
+    95.0      0.95000      0.98921
+    99.0      1.00000      1.09051
+
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  minimum_nights
+
+                                                        Moments
+
+                            N                          87    Sum Weights                 87
+                            Mean               11.3793103    Sum Observations           990
+                            Std Deviation       13.260574    Variance            175.842823
+                            Skewness           0.71105493    Kurtosis            -1.5175782
+                            Uncorrected SS          26388    Corrected SS        15122.4828
+                            Coeff Variation    116.532317    Std Error Mean      1.42168276
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     11.37931     Std Deviation           13.26057
+                                 Median    3.00000     Variance               175.84282
+                                 Mode     30.00000     Range                   29.00000
+                                                       Interquartile Range     28.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  8.004114    Pr > |t|    <.0001
+                                    Sign           M      43.5    Pr >= |M|   <.0001
+                                    Signed Rank    S      1914    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max          30
+                                                99%               30
+                                                95%               30
+                                                90%               30
+                                                75% Q3            30
+                                                50% Median         3
+                                                25% Q1             2
+                                                10%                1
+                                                5%                 1
+                                                1%                 1
+                                                0% Min             1
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                1        80        30        74
+                                                1        78        30        76
+                                                1        72        30        81
+                                                1        69        30        85
+                                                1        52        30        87
+
+
+
+
+      Fitted Normal Distribution for minimum_nights
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        11.37931
+Std Dev     Sigma     13.26057
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.40293941   Pr > D        <0.010
+Cramer-von Mises    W-Sq    2.73486368   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    15.6571659   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      1.00000    -19.46940
+     5.0      1.00000    -10.43239
+    10.0      1.00000     -5.61480
+    25.0      2.00000      2.43519
+    50.0      3.00000     11.37931
+    75.0     30.00000     20.32343
+    90.0     30.00000     28.37342
+    95.0     30.00000     33.19101
+    99.0     30.00000     42.22802
+
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  maximum_nights
+
+                                                        Moments
+
+                            N                          87    Sum Weights                 87
+                            Mean               346.321839    Sum Observations         30130
+                            Std Deviation      383.034442    Variance            146715.384
+                            Skewness           1.28381795    Kurtosis            0.26024214
+                            Uncorrected SS       23052200    Corrected SS          12617523
+                            Coeff Variation    110.600718    Std Error Mean      41.0656026
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     346.3218     Std Deviation          383.03444
+                                 Median   365.0000     Variance                  146715
+                                 Mode     365.0000     Range                       1095
+                                                       Interquartile Range    275.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   8.43338    Pr > |t|    <.0001
+                                    Sign           M      43.5    Pr >= |M|   <.0001
+                                    Signed Rank    S      1914    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max        1125
+                                                99%             1125
+                                                95%             1125
+                                                90%             1125
+                                                75% Q3           365
+                                                50% Median       365
+                                                25% Q1            90
+                                                10%               30
+                                                5%                30
+                                                1%                30
+                                                0% Min            30
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               30        84      1125        54
+                                               30        83      1125        56
+                                               30        74      1125        66
+                                               30        65      1125        82
+                                               30        63      1125        87
+
+
+
+
+      Fitted Normal Distribution for maximum_nights
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        346.3218
+Std Dev     Sigma     383.0344
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.30814003   Pr > D        <0.010
+Cramer-von Mises    W-Sq    1.61232074   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    9.97093507   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0     30.00000   -544.74952
+     5.0     30.00000   -283.71375
+    10.0     30.00000   -144.55655
+    25.0     90.00000     87.96903
+    50.0    365.00000    346.32184
+    75.0    365.00000    604.67464
+    90.0   1125.00000    837.20023
+    95.0   1125.00000    976.35743
+    99.0   1125.00000   1237.39320
+
+
+                                                The UNIVARIATE Procedure
+                                              Variable:  number_of_reviews
+
+                                                        Moments
+
+                            N                          87    Sum Weights                 87
+                            Mean               101.494253    Sum Observations          8830
+                            Std Deviation      58.8164021    Variance            3459.36915
+                            Skewness           -0.0300219    Kurtosis            -1.2019711
+                            Uncorrected SS        1193700    Corrected SS        297505.747
+                            Coeff Variation    57.9504754    Std Error Mean      6.30578019
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     101.4943     Std Deviation           58.81640
+                                 Median   101.0000     Variance                    3459
+                                 Mode       0.0000     Range                  197.00000
+                                                       Interquartile Range    109.00000
+
+     Note: The mode displayed is the smallest of 16 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  16.09543    Pr > |t|    <.0001
+                                    Sign           M      42.5    Pr >= |M|   <.0001
+                                    Signed Rank    S    1827.5    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max         197
+                                                99%              197
+                                                95%              193
+                                                90%              183
+                                                75% Q3           155
+                                                50% Median       101
+                                                25% Q1            46
+                                                10%               24
+                                                5%                 4
+                                                1%                 0
+                                                0% Min             0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                0        25       193        23
+                                                0        22       195        40
+                                                3        32       196        58
+                                                3        31       197        51
+                                                4        66       197        55
+
+
+
+
+      Fitted Normal Distribution for number_of_reviews
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        101.4943
+Std Dev     Sigma      58.8164
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.08737828   Pr > D         0.098
+Cramer-von Mises    W-Sq    0.15283822   Pr > W-Sq      0.022
+Anderson-Darling    A-Sq    1.05368748   Pr > A-Sq      0.009
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      0.00000    -35.33316
+     5.0      4.00000      4.74988
+    10.0     24.00000     26.11800
+    25.0     46.00000     61.82319
+    50.0    101.00000    101.49425
+    75.0    155.00000    141.16531
+    90.0    183.00000    176.87051
+    95.0    193.00000    198.23863
+    99.0    197.00000    238.32166
+
+
+                                                The UNIVARIATE Procedure
+                                            Variable:  review_scores_rating
+
+                                                        Moments
+
+                            N                          87    Sum Weights                 87
+                            Mean               4.26931034    Sum Observations        371.43
+                            Std Deviation      0.43053993    Variance            0.18536464
+                            Skewness            -0.075602    Kurtosis            -1.2467536
+                            Uncorrected SS      1601.6913    Corrected SS        15.9413586
+                            Coeff Variation    10.0845312    Std Error Mean      0.04615873
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     4.269310     Std Deviation            0.43054
+                                 Median   4.290000     Variance                 0.18536
+                                 Mode     4.740000     Range                    1.48000
+                                                       Interquartile Range      0.76000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  92.49194    Pr > |t|    <.0001
+                                    Sign           M      43.5    Pr >= |M|   <.0001
+                                    Signed Rank    S      1914    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max        5.00
+                                                99%             5.00
+                                                95%             4.91
+                                                90%             4.76
+                                                75% Q3          4.68
+                                                50% Median      4.29
+                                                25% Q1          3.92
+                                                10%             3.68
+                                                5%              3.61
+                                                1%              3.52
+                                                0% Min          3.52
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                             3.52        24      4.91        64
+                                             3.53         3      4.95        84
+                                             3.55        55      4.98        67
+                                             3.56        33      5.00        50
+                                             3.61        68      5.00        73
+
+
+
+
+      Fitted Normal Distribution for review_scores_rating
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu         4.26931
+Std Dev     Sigma      0.43054
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.10926241   Pr > D         0.011
+Cramer-von Mises    W-Sq    0.20612038   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    1.38820568   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      3.52000      3.26772
+     5.0      3.61000      3.56114
+    10.0      3.68000      3.71755
+    25.0      3.92000      3.97892
+    50.0      4.29000      4.26931
+    75.0      4.68000      4.55971
+    90.0      4.76000      4.82107
+    95.0      4.91000      4.97749
+    99.0      5.00000      5.27090
+
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  bath_per_person
+
+                                                        Moments
+
+                            N                          87    Sum Weights                 87
+                            Mean               0.66257184    Sum Observations      57.64375
+                            Std Deviation      0.79517369    Variance             0.6323012
+                            Skewness           2.50896017    Kurtosis            6.86663817
+                            Uncorrected SS     92.5710286    Corrected SS        54.3779032
+                            Coeff Variation    120.013204    Std Error Mean      0.08525157
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.662572     Std Deviation            0.79517
+                                 Median   0.375000     Variance                 0.63230
+                                 Mode     0.250000     Range                    3.95000
+                                                       Interquartile Range      0.60000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  7.771961    Pr > |t|    <.0001
+                                    Sign           M      43.5    Pr >= |M|   <.0001
+                                    Signed Rank    S      1914    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       4.000
+                                                99%            4.000
+                                                95%            2.500
+                                                90%            1.500
+                                                75% Q3         0.800
+                                                50% Median     0.375
+                                                25% Q1         0.200
+                                                10%            0.125
+                                                5%             0.100
+                                                1%             0.050
+                                                0% Min         0.050
+
+                                                 Extreme Observations          
+
+                                              Lowest              Highest
+                                            Value       Obs     Value       Obs
+                                        ---------  --------  --------  --------
+                                        0.0500000        86       2.5        46
+                                        0.0625000        59       2.5        53
+                                        0.0625000        28       3.0        67
+                                        0.0833333        43       4.0         8
+                                        0.1000000        60       4.0        55
+
+
+
+
+      Fitted Normal Distribution for bath_per_person
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        0.662572
+Std Dev     Sigma     0.795174
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.25915929   Pr > D        <0.010
+Cramer-von Mises    W-Sq    1.59216127   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    8.77770644   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      0.05000     -1.18728
+     5.0      0.10000     -0.64537
+    10.0      0.12500     -0.35648
+    25.0      0.20000      0.12624
+    50.0      0.37500      0.66257
+    75.0      0.80000      1.19891
+    90.0      1.50000      1.68163
+    95.0      2.50000      1.97052
+    99.0      4.00000      2.51242
+
+                                                   The Jenner System             09:05 Saturday, November 28, 2026     8
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+host_response_rate           36
+host_acceptance_rate         38
+review_scores_rating         64
+
+
+                                                                      Cumulative    Cumulative
+                      host_response_rate    Frequency    Percent     Frequency      Percent
+                      ---------------------------------------------------------------------------
+                      0.6                           1      1.15            1         1.15
+                      0.61                          2      2.30            3         3.45
+                      0.62                          1      1.15            4         4.60
+                      0.63                          1      1.15            5         5.75
+                      0.64                          2      2.30            7         8.05
+                      0.65                          2      2.30            9        10.34
+                      0.66                          2      2.30           11        12.64
+                      0.67                          2      2.30           13        14.94
+                      0.68                          2      2.30           15        17.24
+                      0.7                           6      6.90           21        24.14
+                      0.71                          2      2.30           23        26.44
+                      0.72                          2      2.30           25        28.74
+                      0.73                          2      2.30           27        31.03
+                      0.75                          1      1.15           28        32.18
+                      0.76                          3      3.45           31        35.63
+                      0.77                          3      3.45           34        39.08
+                      0.78                          1      1.15           35        40.23
+                      0.79                          4      4.60           39        44.83
+                      0.8                           2      2.30           41        47.13
+                      0.81                          2      2.30           43        49.43
+                      0.83                          3      3.45           46        52.87
+                      0.84                          2      2.30           48        55.17
+                      0.86                          3      3.45           51        58.62
+                      0.87                          2      2.30           53        60.92
+                      0.88                          2      2.30           55        63.22
+                      0.89                          1      1.15           56        64.37
+                      0.9                           1      1.15           57        65.52
+                      0.91                          3      3.45           60        68.97
+                      0.92                          1      1.15           61        70.11
+                      0.93                          2      2.30           63        72.41
+                      0.94                          4      4.60           67        77.01
+                      0.95                          1      1.15           68        78.16
+                      0.96                          1      1.15           69        79.31
+                      0.97                         12     13.79           81        93.10
+                      0.98                          4      4.60           85        97.70
+                      0.99                          2      2.30           87       100.00
+
+                                                                       Cumulative    Cumulative
+                     host_acceptance_rate    Frequency    Percent     Frequency      Percent
+                     -----------------------------------------------------------------------------
+                     0.51                            1      1.15            1         1.15
+                     0.52                            3      3.45            4         4.60
+                     0.53                            4      4.60            8         9.20
+                     0.54                            4      4.60           12        13.79
+                     0.55                            3      3.45           15        17.24
+                     0.56                            2      2.30           17        19.54
+                     0.57                            2      2.30           19        21.84
+                     0.58                            1      1.15           20        22.99
+                     0.59                            2      2.30           22        25.29
+                     0.6                             1      1.15           23        26.44
+                     0.62                            3      3.45           26        29.89
+                     0.63                            1      1.15           27        31.03
+                     0.64                            1      1.15           28        32.18
+                     0.65                            2      2.30           30        34.48
+                     0.67                            2      2.30           32        36.78
+                     0.69                            4      4.60           36        41.38
+                     0.73                            2      2.30           38        43.68
+                     0.74                            3      3.45           41        47.13
+                     0.76                            4      4.60           45        51.72
+                     0.77                            1      1.15           46        52.87
+                     0.78                            1      1.15           47        54.02
+                     0.8                             2      2.30           49        56.32
+                     0.81                            3      3.45           52        59.77
+                     0.82                            1      1.15           53        60.92
+                     0.83                            1      1.15           54        62.07
+                     0.84                            5      5.75           59        67.82
+                     0.85                            2      2.30           61        70.11
+                     0.86                            2      2.30           63        72.41
+                     0.87                            4      4.60           67        77.01
+                     0.88                            1      1.15           68        78.16
+                     0.89                            1      1.15           69        79.31
+                     0.9                             1      1.15           70        80.46
+                     0.91                            1      1.15           71        81.61
+                     0.92                            9     10.34           80        91.95
+                     0.94                            1      1.15           81        93.10
+                     0.95                            3      3.45           84        96.55
+                     0.97                            2      2.30           86        98.85
+                     1                               1      1.15           87       100.00
+
+                                                                       Cumulative    Cumulative
+                     review_scores_rating    Frequency    Percent     Frequency      Percent
+                     -----------------------------------------------------------------------------
+                     3.52                            1      1.15            1         1.15
+                     3.53                            1      1.15            2         2.30
+                     3.55                            1      1.15            3         3.45
+                     3.56                            1      1.15            4         4.60
+                     3.61                            1      1.15            5         5.75
+                     3.62                            1      1.15            6         6.90
+                     3.63                            2      2.30            8         9.20
+                     3.68                            1      1.15            9        10.34
+                     3.7                             1      1.15           10        11.49
+                     3.72                            1      1.15           11        12.64
+                     3.73                            1      1.15           12        13.79
+                     3.74                            1      1.15           13        14.94
+                     3.76                            3      3.45           16        18.39
+                     3.77                            1      1.15           17        19.54
+                     3.82                            1      1.15           18        20.69
+                     3.85                            2      2.30           20        22.99
+                     3.91                            1      1.15           21        24.14
+                     3.92                            2      2.30           23        26.44
+                     3.93                            1      1.15           24        27.59
+                     3.94                            1      1.15           25        28.74
+                     3.96                            1      1.15           26        29.89
+                     3.98                            3      3.45           29        33.33
+                     4.02                            1      1.15           30        34.48
+                     4.03                            1      1.15           31        35.63
+                     4.07                            2      2.30           33        37.93
+                     4.12                            2      2.30           35        40.23
+                     4.15                            1      1.15           36        41.38
+                     4.16                            1      1.15           37        42.53
+                     4.17                            1      1.15           38        43.68
+                     4.18                            1      1.15           39        44.83
+                     4.19                            2      2.30           41        47.13
+                     4.24                            1      1.15           42        48.28
+                     4.27                            1      1.15           43        49.43
+                     4.29                            1      1.15           44        50.57
+                     4.3                             1      1.15           45        51.72
+                     4.31                            2      2.30           47        54.02
+                     4.32                            1      1.15           48        55.17
+                     4.37                            1      1.15           49        56.32
+                     4.38                            1      1.15           50        57.47
+                     4.39                            1      1.15           51        58.62
+                     4.45                            2      2.30           53        60.92
+                     4.46                            1      1.15           54        62.07
+                     4.48                            1      1.15           55        63.22
+                     4.51                            1      1.15           56        64.37
+                     4.53                            1      1.15           57        65.52
+                     4.54                            1      1.15           58        66.67
+                     4.56                            1      1.15           59        67.82
+                     4.57                            1      1.15           60        68.97
+                     4.63                            1      1.15           61        70.11
+                     4.64                            2      2.30           63        72.41
+                     4.66                            1      1.15           64        73.56
+                     4.67                            1      1.15           65        74.71
+                     4.68                            1      1.15           66        75.86
+                     4.73                            1      1.15           67        77.01
+                     4.74                            8      9.20           75        86.21
+                     4.75                            2      2.30           77        88.51
+                     4.76                            2      2.30           79        90.80
+                     4.82                            1      1.15           80        91.95
+                     4.83                            1      1.15           81        93.10
+                     4.84                            1      1.15           82        94.25
+                     4.91                            1      1.15           83        95.40
+                     4.95                            1      1.15           84        96.55
+                     4.98                            1      1.15           85        97.70
+                     5                               2      2.30           87       100.00
+                                                   The Jenner System             09:05 Saturday, November 28, 2026     9
+
+                                                   The CORR Procedure
+
+                           4  Variables:  min_nights_tf max_nights_tf bpp_tf   num_reviews_tf
+
+
+                                                   Simple Statistics
+
+                  Variable               N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                  min_nights_tf         87     1.86593     1.13978   162.33578     0.69315     3.43399
+                  max_nights_tf         87     5.16095     1.26455   449.00228     3.43399     7.02643
+                  bpp_tf                87     0.71541     0.39053    62.24080     0.22361     2.00000
+                  num_reviews_tf        87     4.30121     1.08392   374.20552     0.00000     5.28827
+
+
+                                        Pearson Correlation Coefficients, N = 87
+                                              Prob > |r| under H0: Rho=0
+
+                                       min_nights_tf  max_nights_tf        bpp_tf  num_reviews_tf
+
+                       min_nights_tf         1.00000        0.22693       0.00824        -0.01467
+                                                             0.0345        0.9396          0.8928
+
+                       max_nights_tf         0.22693        1.00000       0.01094        -0.08004
+                                              0.0345                       0.9199          0.4612
+
+                       bpp_tf                0.00824        0.01094       1.00000        -0.09570
+                                              0.9396         0.9199                        0.3779
+
+                       num_reviews_tf       -0.01467       -0.08004      -0.09570         1.00000
+                                              0.8928         0.4612        0.3779
+                                                   The Jenner System             09:05 Saturday, November 28, 2026    10
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  min_nights_tf
+
+                                                        Moments
+
+                            N                          87    Sum Weights                 87
+                            Mean               1.86592845    Sum Observations    162.335775
+                            Std Deviation      1.13977729    Variance            1.29909226
+                            Skewness           0.58046863    Kurtosis            -1.5059812
+                            Uncorrected SS     414.628876    Corrected SS        111.721934
+                            Coeff Variation    61.0836543    Std Error Mean      0.12219695
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     1.865928     Std Deviation            1.13978
+                                 Median   1.386294     Variance                 1.29909
+                                 Mode     3.433987     Range                    2.74084
+                                                       Interquartile Range      2.33537
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  15.26984    Pr > |t|    <.0001
+                                    Sign           M      43.5    Pr >= |M|   <.0001
+                                    Signed Rank    S      1914    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max    3.433987
+                                                99%         3.433987
+                                                95%         3.433987
+                                                90%         3.433987
+                                                75% Q3      3.433987
+                                                50% Median  1.386294
+                                                25% Q1      1.098612
+                                                10%         0.693147
+                                                5%          0.693147
+                                                1%          0.693147
+                                                0% Min      0.693147
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                         0.693147        80   3.43399        74
+                                         0.693147        78   3.43399        76
+                                         0.693147        72   3.43399        81
+                                         0.693147        69   3.43399        85
+                                         0.693147        52   3.43399        87
+
+
+
+
+      Fitted Normal Distribution for min_nights_tf
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        1.865928
+Std Dev     Sigma     1.139777
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.32972117   Pr > D        <0.010
+Cramer-von Mises    W-Sq    1.72601146   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq     10.286962   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      0.69315     -0.78559
+     5.0      0.69315     -0.00884
+    10.0      0.69315      0.40525
+    25.0      1.09861      1.09716
+    50.0      1.38629      1.86593
+    75.0      3.43399      2.63470
+    90.0      3.43399      3.32661
+    95.0      3.43399      3.74070
+    99.0      3.43399      4.51745
+
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  max_nights_tf
+
+                                                        Moments
+
+                            N                          87    Sum Weights                 87
+                            Mean               5.16094576    Sum Observations    449.002282
+                            Std Deviation      1.26454791    Variance            1.59908143
+                            Skewness           -0.0006903    Kurtosis            -1.2915728
+                            Uncorrected SS     2454.79743    Corrected SS        137.521003
+                            Coeff Variation    24.5022515    Std Error Mean      0.13557377
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     5.160946     Std Deviation            1.26455
+                                 Median   5.902633     Variance                 1.59908
+                                 Mode     5.902633     Range                    3.59244
+                                                       Interquartile Range      1.39177
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  38.06744    Pr > |t|    <.0001
+                                    Sign           M      43.5    Pr >= |M|   <.0001
+                                    Signed Rank    S      1914    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max     7.02643
+                                                99%          7.02643
+                                                95%          7.02643
+                                                90%          7.02643
+                                                75% Q3       5.90263
+                                                50% Median   5.90263
+                                                25% Q1       4.51086
+                                                10%          3.43399
+                                                5%           3.43399
+                                                1%           3.43399
+                                                0% Min       3.43399
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                          3.43399        84   7.02643        54
+                                          3.43399        83   7.02643        56
+                                          3.43399        74   7.02643        66
+                                          3.43399        65   7.02643        82
+                                          3.43399        63   7.02643        87
+
+
+
+
+      Fitted Normal Distribution for max_nights_tf
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        5.160946
+Std Dev     Sigma     1.264548
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.22698537   Pr > D        <0.010
+Cramer-von Mises    W-Sq     0.7324946   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    4.45009806   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      3.43399      2.21917
+     5.0      3.43399      3.08095
+    10.0      3.43399      3.54036
+    25.0      4.51086      4.30802
+    50.0      5.90263      5.16095
+    75.0      5.90263      6.01387
+    90.0      7.02643      6.78153
+    95.0      7.02643      7.24094
+    99.0      7.02643      8.10272
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  bpp_tf
+
+                                                        Moments
+
+                            N                          87    Sum Weights                 87
+                            Mean               0.71541145    Sum Observations    62.2407965
+                            Std Deviation      0.39052694    Variance            0.15251129
+                            Skewness           1.41130191    Kurtosis            1.87366604
+                            Uncorrected SS       57.64375    Corrected SS        13.1159712
+                            Coeff Variation    54.5877398    Std Error Mean      0.04186888
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.715411     Std Deviation            0.39053
+                                 Median   0.612372     Variance                 0.15251
+                                 Mode     0.500000     Range                    1.77639
+                                                       Interquartile Range      0.44721
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  17.08695    Pr > |t|    <.0001
+                                    Sign           M      43.5    Pr >= |M|   <.0001
+                                    Signed Rank    S      1914    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max    2.000000
+                                                99%         2.000000
+                                                95%         1.581139
+                                                90%         1.224745
+                                                75% Q3      0.894427
+                                                50% Median  0.612372
+                                                25% Q1      0.447214
+                                                10%         0.353553
+                                                5%          0.316228
+                                                1%          0.223607
+                                                0% Min      0.223607
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                         0.223607        86   1.58114        46
+                                         0.250000        59   1.58114        53
+                                         0.250000        28   1.73205        67
+                                         0.288675        43   2.00000         8
+                                         0.316228        60   2.00000        55
+
+
+
+
+      Fitted Normal Distribution for bpp_tf
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        0.715411
+Std Dev     Sigma     0.390527
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.18664391   Pr > D        <0.010
+Cramer-von Mises    W-Sq    0.57710822   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    3.41573204   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      0.22361     -0.19309
+     5.0      0.31623      0.07305
+    10.0      0.35355      0.21493
+    25.0      0.44721      0.45201
+    50.0      0.61237      0.71541
+    75.0      0.89443      0.97882
+    90.0      1.22474      1.21589
+    95.0      1.58114      1.35777
+    99.0      2.00000      1.62391
+
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  num_reviews_tf
+
+                                                        Moments
+
+                            N                          87    Sum Weights                 87
+                            Mean               4.30121292    Sum Observations    374.205524
+                            Std Deviation      1.08392016    Variance            1.17488291
+                            Skewness           -2.1394167    Kurtosis            5.27225631
+                            Uncorrected SS     1710.57756    Corrected SS         101.03993
+                            Coeff Variation    25.2003372    Std Error Mean      0.11620844
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     4.301213     Std Deviation            1.08392
+                                 Median   4.624973     Variance                 1.17488
+                                 Mode     0.000000     Range                    5.28827
+                                                       Interquartile Range      1.19971
+
+     Note: The mode displayed is the smallest of 16 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  37.01291    Pr > |t|    <.0001
+                                    Sign           M      42.5    Pr >= |M|   <.0001
+                                    Signed Rank    S    1827.5    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max     5.28827
+                                                99%          5.28827
+                                                95%          5.26786
+                                                90%          5.21494
+                                                75% Q3       5.04986
+                                                50% Median   4.62497
+                                                25% Q1       3.85015
+                                                10%          3.21888
+                                                5%           1.60944
+                                                1%           0.00000
+                                                0% Min       0.00000
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                          0.00000        25   5.26786        23
+                                          0.00000        22   5.27811        40
+                                          1.38629        32   5.28320        58
+                                          1.38629        31   5.28827        51
+                                          1.60944        66   5.28827        55
+
+
+
+
+      Fitted Normal Distribution for num_reviews_tf
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        4.301213
+Std Dev     Sigma      1.08392
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.18124423   Pr > D        <0.010
+Cramer-von Mises    W-Sq    0.86073907   Pr > W-Sq     <0.005
+Anderson-Darling    A-Sq    5.35160313   Pr > A-Sq     <0.005
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0      0.00000      1.77964
+     5.0      1.60944      2.51832
+    10.0      3.21888      2.91211
+    25.0      3.85015      3.57012
+    50.0      4.62497      4.30121
+    75.0      5.04986      5.03231
+    90.0      5.21494      5.69031
+    95.0      5.26786      6.08410
+    99.0      5.28827      6.82279
+
+                                                   The Jenner System             09:05 Saturday, November 28, 2026    11
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+neighbourhood_cleansed         10
+property_type                 6
+room_type                     2
+
+
+                                                                        Cumulative    Cumulative
+                    neighbourhood_cleansed    Frequency    Percent     Frequency      Percent
+                    -------------------------------------------------------------------------------
+                    Austin                            9     10.34            9        10.34
+                    Avondale                          9     10.34           18        20.69
+                    Englewood                         9     10.34           27        31.03
+                    Hyde Park                         9     10.34           36        41.38
+                    Lake View                         9     10.34           45        51.72
+                    Lincoln Park                      9     10.34           54        62.07
+                    Loop                              9     10.34           63        72.41
+                    Uptown                            9     10.34           72        82.76
+                    West Town                         9     10.34           81        93.10
+                    Near North Side                   6      6.90           87       100.00
+
+                                                                       Cumulative    Cumulative
+                     property_type           Frequency    Percent     Frequency      Percent
+                     -----------------------------------------------------------------------------
+                     Entire condo                   15     17.24           15        17.24
+                     Entire home                    15     17.24           30        34.48
+                     Entire loft                    15     17.24           45        51.72
+                     Private room in home           15     17.24           60        68.97
+                     Room in hotel                  15     17.24           75        86.21
+                     Entire rental unit             12     13.79           87       100.00
+
+                                                                     Cumulative    Cumulative
+                        room_type          Frequency    Percent     Frequency      Percent
+                        ------------------------------------------------------------------------
+                        Private room              45     51.72           45        51.72
+                        Entire home/apt           42     48.28           87       100.00
+                                                   The Jenner System             09:05 Saturday, November 28, 2026    12
+
+                                               The SURVEYSELECT Procedure
+
+                                        Selection Method  Simple Random Sampling
+
+                                            Input Data Set         AIRBNB  
+                                            Random Number Seed     42      
+                                            Sampling Rate          0.2     
+                                            Selection Probability  0.206897
+                                            Sampling Weight        4.833333
+                                            Output Data Set        SPLIT   
